@@ -165,7 +165,7 @@ async def generate_token_backup(region: str):
             'Connection': "Keep-Alive",
             'Accept-Encoding': "gzip",
             'Content-Type': "application/octet-stream",
-            'X-Unity-Version': "2018.4.12f1",
+            'X-Unity-Version': "2018.4.11f1",
             'X-GA': "v1 1",
             'ReleaseVersion': config['release_version']
         }
@@ -240,7 +240,7 @@ async def GetAccountInformation(uid, region):
             'Accept-Encoding': "gzip",
             'Content-Type': "application/octet-stream",
             'Authorization': token,
-            'X-Unity-Version': "2018.4.12f1",
+            'X-Unity-Version': "2018.4.11f1",
             'X-GA': "v1 1",
             'ReleaseVersion': config['release_version']
         }
@@ -451,7 +451,7 @@ def get_full_info():
 def home():
     return jsonify({
         "status": "success",
-        "version": "OB56",
+        "version": "OB55",
         "endpoint": "/info?uid=<uid>",
         "example": "/info?uid=3180550250",
         "priority": "BD",
