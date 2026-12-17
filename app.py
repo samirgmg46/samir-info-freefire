@@ -24,12 +24,11 @@ except ImportError as e:
 # CONFIG
 # =============================================
 
-RELEASEVERSION = "OB56"
+RELEASEVERSION = "OB55"
 USERAGENT = "Dalvik/2.1.0 (Linux; U; Android 14; CPH2095 Build/RKQ1.211119.001)"
 
-MAIN_KEY = b'4>!?DMF*4U+:T$.4'
-MAIN_IV = b'tru1*eN!tIC.b}j~'
-
+MAIN_KEY = b'Yg&tc%DEuh6%Zc^8'
+MAIN_IV = b'6oyZDr22E3ychjM%'
 # =============================================
 # JWT TOKEN API
 # =============================================
@@ -166,7 +165,7 @@ async def generate_token_backup(region: str):
             'Connection': "Keep-Alive",
             'Accept-Encoding': "gzip",
             'Content-Type': "application/octet-stream",
-            'X-Unity-Version': "2018.4.11f1",
+            'X-Unity-Version': "2018.4.12f1",
             'X-GA': "v1 1",
             'ReleaseVersion': config['release_version']
         }
