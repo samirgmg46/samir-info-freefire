@@ -24,7 +24,7 @@ except ImportError as e:
 # CONFIG
 # =============================================
 
-RELEASEVERSION = "OB55"
+RELEASEVERSION = "OB56"
 USERAGENT = "Dalvik/2.1.0 (Linux; U; Android 14; CPH2095 Build/RKQ1.211119.001)"
 
 MAIN_KEY = b'Yg&tc%DEuh6%Zc^8'
