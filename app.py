@@ -53,7 +53,7 @@ ACCOUNT_CREDENTIALS = {
 # =============================================
 
 REGION_CONFIG = {
-    "BD": {"server_url": "https://clientbp.ppmainecoonghj.com", "release_version": "OB55"},
+    "BD": {"server_url": "https://clientbp.ppmainecoonghj.com", "release_version": "OB56"},
     "IND": {"server_url": "https://client.ind.freefiremobile.com", "release_version": "OB55"},
     "BR": {"server_url": "https://client.us.freefiremobile.com", "release_version": "OB55"}
 }
