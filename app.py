@@ -24,11 +24,11 @@ except ImportError as e:
 # CONFIG
 # =============================================
 
-RELEASEVERSION = "OB55"
+RELEASEVERSION = "OB56"
 USERAGENT = "Dalvik/2.1.0 (Linux; U; Android 14; CPH2095 Build/RKQ1.211119.001)"
 
-MAIN_KEY = b'Yg&tc%DEuh6%Zc^8'
-MAIN_IV = b'6oyZDr22E3ychjM%'
+MAIN_KEY = b'4>!?DMF*4U+:T$.4'
+MAIN_IV = b'tru1*eN!tIC.b}j~'
 
 # =============================================
 # JWT TOKEN API
@@ -241,7 +241,7 @@ async def GetAccountInformation(uid, region):
             'Accept-Encoding': "gzip",
             'Content-Type': "application/octet-stream",
             'Authorization': token,
-            'X-Unity-Version': "2018.4.11f1",
+            'X-Unity-Version': "2018.4.12f1",
             'X-GA': "v1 1",
             'ReleaseVersion': config['release_version']
         }
@@ -452,7 +452,7 @@ def get_full_info():
 def home():
     return jsonify({
         "status": "success",
-        "version": "OB55",
+        "version": "OB56",
         "endpoint": "/info?uid=<uid>",
         "example": "/info?uid=3180550250",
         "priority": "BD",
